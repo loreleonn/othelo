@@ -1,0 +1,14 @@
+# CLion
+.idea/
+
+# CMake
+cmake-build-*/
+build/
+
+# Binarios
+*.exe
+*.out
+*.o
+
+# Sistema
+.DS_Store
